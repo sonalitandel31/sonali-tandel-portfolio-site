@@ -5,7 +5,7 @@ const certificates = [
     issuer: "Coursera",
     date: "Nov 2025",
     image: "/assets/certificates/angular.jpeg",
-    link: "#"
+    link: "https://www.coursera.org/account/accomplishments/specialization/SWRS7X9EGSH8"
   },
   {
     id: 2,

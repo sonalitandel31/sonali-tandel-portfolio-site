@@ -25,7 +25,6 @@ const Contact = () => {
       <div className="container mx-auto max-w-5xl">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           
-          {/* Left Side: Text & Info */}
           <motion.div
             animate={controls}
             initial={{ opacity: 0, x: -30 }}
@@ -43,7 +42,6 @@ const Contact = () => {
               </p>
             </div>
 
-            {/* Quick Contact Info */}
             <div className="space-y-4 pt-4">
               <div className="flex items-center gap-4 text-gray-400">
                 <div className="w-10 h-10 rounded-full bg-white dark:bg-white/5 border border-gray-100 dark:border-white/10 flex items-center justify-center text-blue-600 font-bold">@</div>

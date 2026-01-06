@@ -1,16 +1,101 @@
-# React + Vite
+# Sonali Tandel – Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains my personal portfolio website, built to showcase my skills, projects, and experience as a Software Engineer.  
+The portfolio reflects my focus on clean UI, responsive design, and modern frontend development practices.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+🔗 https://sonali-tandel-portfolio.vercel.app  
+*(Deployed using Vercel)*
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Vite
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Version Control:** Git, GitHub
+- **Deployment:** Vercel
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Key Features
+- Fully responsive design (mobile, tablet, desktop)
+- Clean and professional user interface
+- Smooth animations and transitions
+- Modular and reusable React components
+- Project showcase section
+- About Me and Contact sections
+
+---
+
+## 📂 Project Structure
+```
+sonali-tandel-portfolio/
+├── public/
+├── src/
+│ ├── assets/
+│ ├── components/
+│ ├── data/
+│ ├── hooks/
+│ ├── utils/
+│ ├── App.jsx
+│ ├── App.css
+│ ├── index.css
+│ └── main.jsx
+├── index.html
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+├── .gitignore
+└── README.md
+```
+---
+
+## ⚙️ Getting Started (Local Setup)
+
+Follow these steps to run the project locally:
+
+```bash
+git clone https://github.com/sonali-tandel/sonali-tandel-portfolio.git
+cd sonali-tandel-portfolio
+npm install
+npm run dev
+
+The application will run on:  http://localhost:5173
+```
+---
+
+## 📸 Screenshots
+
+```
+/screenshots/home.png
+/screenshots/about.png
+/screenshots/skills.png
+/screenshots/education.png
+/screenshots/projects.png
+/screenshots/certificates.png
+/screenshots/contact.png
+```
+
+---
+
+## 👩‍💻 About Me
+I am a Software Engineer with a strong foundation in frontend development and hands-on experience in building full-stack projects.
+I enjoy working with modern JavaScript frameworks, writing clean code, and continuously improving my technical skills.
+
+### Interests
+- Frontend & Full-Stack Development
+- Building real-world web applications
+- Learning new technologies and best practices
+
+---
+
+### 📬 Contact
+
+- **GitHub:** https://github.com/sonali-tandel
+- **LinkedIn:** https://www.linkedin.com/in/sonali-tandel
+- **Email:** tandelsonali31@gmail.com

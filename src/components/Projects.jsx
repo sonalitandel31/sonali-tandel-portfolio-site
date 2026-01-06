@@ -15,7 +15,6 @@ const Projects = () => {
     >
       <div className="container mx-auto max-w-6xl">
         
-        {/* Refined Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
           <div>
             <motion.p
@@ -43,7 +42,6 @@ const Projects = () => {
           </motion.div>
         </div>
 
-        {/* Standard Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <ProjectCard

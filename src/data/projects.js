@@ -10,7 +10,7 @@ const projects = [
     tech: ["MongoDB", "Express.js", "React.js", "Node.js"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Online-Learning-Platform_MERN",
-    image: "/assets/projects/qr-code.png",
+    image: "/assets/projects/lms.png",
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ const projects = [
     tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Hospital-Management-System",
-    image: "/assets/projects/lms.png",
+    image: "/assets/projects/hms.png",
   },
   {
     id: 3,
@@ -28,7 +28,7 @@ const projects = [
     tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Ecommerce-Clothing-Store",
-    image: "/assets/projects/lms.png",
+    image: "/assets/projects/ecommerce.png",
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ const projects = [
     tech: ["Python", "NLP (spaCy, TF-IDF)", "Streamlit"],
     demo: "#",
     github: "https://github.com/sonalitandel31/AI-Powered-Resume-Screening-Tool",
-    image: "/assets/projects/lms.png",
+    image: "/assets/projects/resume_screener.png",
   },
   {
     id: 5,
@@ -46,7 +46,7 @@ const projects = [
     tech: ["OpenCV", "TensorFlow", "CNN"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Face-Mask-Detector",
-    image: "/assets/projects/lms.png",
+    image: "/assets/projects/face_mask.png",
   },
   {
     id: 6,
@@ -55,7 +55,7 @@ const projects = [
     tech: ["Python", "Scikit-learn", "NLTK"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Fake-News-Detector",
-    image: "/assets/projects/lms.png",
+    image: "/assets/projects/fake_news.png",
   },
 ];
 

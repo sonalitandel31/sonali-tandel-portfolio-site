@@ -14,5 +14,11 @@ export const skills = {
   database: [
     { name: "MongoDB", level: 68 },
     { name: "MySQL", level: 66 }
-  ]
+  ],
+  tools: [
+  { name: "Git", level: 75 },
+  { name: "GitHub", level: 72 },
+  { name: "VS Code", level: 80 },
+  { name: "Postman", level: 70 }
+]
 };
