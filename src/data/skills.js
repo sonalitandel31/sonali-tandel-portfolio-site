@@ -4,7 +4,8 @@ export const skills = {
     { name: "CSS", level: 82 },
     { name: "JavaScript", level: 80 },
     { name: "React.js", level: 78 },
-    { name: "Tailwind CSS", level: 75 }
+    { name: "Bootstrap", level: 70 },
+    { name: "Tailwind CSS", level: 65 }
   ],
   backend: [
     { name: "Node.js", level: 70 },

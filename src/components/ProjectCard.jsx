@@ -7,7 +7,6 @@ const ProjectCard = ({ project, index, controls }) => {
 
   return (
     <>
-      {/* Image Preview Modal */}
       {previewImage && (
         <div
           className="fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-6"
@@ -27,7 +26,6 @@ const ProjectCard = ({ project, index, controls }) => {
         transition={{ delay: index * 0.1, duration: 0.6 }}
         className="group flex flex-col h-full bg-white dark:bg-[#111] border border-gray-100 dark:border-white/5 rounded-2xl overflow-hidden transition-all duration-300 hover:border-blue-500/30"
       >
-        {/* Image Section */}
         <div className="relative aspect-[16/10] bg-gray-50 dark:bg-black flex items-center justify-center">
           <img
             src={project.image}
@@ -37,7 +35,6 @@ const ProjectCard = ({ project, index, controls }) => {
           />
         </div>
 
-        {/* Content */}
         <div className="p-6 flex flex-col flex-grow">
           <div className="flex-grow">
             <h3 className="text-xl font-bold dark:text-white mb-2 tracking-tight group-hover:text-blue-600 transition-colors">
@@ -62,7 +59,6 @@ const ProjectCard = ({ project, index, controls }) => {
             </p>
           </div>
 
-          {/* Footer */}
           <div className="flex items-center justify-between pt-5 border-t border-gray-50 dark:border-white/5">
             <a
               href={isDemoAvailable ? project.demo : "#"}

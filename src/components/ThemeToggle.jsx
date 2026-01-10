@@ -1,7 +1,7 @@
 import React, { useContext } from 'react';
 import { ThemeContext } from '../App';
 import { motion, AnimatePresence } from 'framer-motion';
-import { HiSun, HiMoon } from 'react-icons/hi2'; // Modern, bold icons
+import { HiSun, HiMoon } from 'react-icons/hi2'; 
 
 const ThemeToggle = () => {
   const { darkMode, toggleTheme } = useContext(ThemeContext);

@@ -20,7 +20,7 @@ const certificates = [
     title: "Artificial Intelligence Course Completion Certificate",
     issuer: "YHills",
     date: "Apr 2025",
-    image: "/assets/certificates/ai_course.png",
+    image: "/assets/certificates/course_complete_yhills.jpeg",
     link: "#"
   },
   {
@@ -28,7 +28,7 @@ const certificates = [
     title: "Artificial Intelligence Project Completion Certificate",
     issuer: "YHills",
     date: "Apr 2025",
-    image: "/assets/certificates/ai_course.png",
+    image: "/assets/certificates/project_complete_yhills.jpeg",
     link: "#"
   },
   {
@@ -36,7 +36,7 @@ const certificates = [
     title: "Artificial Intelligence Internship Completion Certificate",
     issuer: "YHills",
     date: "Apr 2025",
-    image: "/assets/certificates/ai_course.png",
+    image: "/assets/certificates/internship_complete_yhills.jpeg",
     link: "#"
   },
   {
