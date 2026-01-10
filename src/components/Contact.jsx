@@ -6,132 +6,217 @@ import emailjs from '@emailjs/browser';
 
 const Contact = () => {
   const { ref, controls } = useScrollAnimation();
-  const [isSending, setIsSending] = useState(false); 
+  const [isSending, setIsSending] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [serverError, setServerError] = useState(null);
 
-  const { register, handleSubmit, formState: { errors }, reset } = useForm();
+  const {
+    register,
+    handleSubmit,
+    formState: { errors },
+    reset,
+  } = useForm();
 
   const onSubmit = (data) => {
     setIsSending(true);
+    setServerError(null);
 
-    const serviceID = 'service_9ftzloe';
-    const templateID = 'template_0yc7req'; 
-    const publicKey = 'xX9Ki6nbtdHCuTJqm'; 
+    const serviceID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
     const templateParams = {
       from_name: data.name,
       from_email: data.email,
       message: data.message,
-      to_name: 'Sonali Tandel', 
+      to_name: 'Sonali Tandel',
     };
 
-    emailjs.send(serviceID, templateID, templateParams, publicKey)
-      .then((response) => {
-        console.log('SUCCESS!', response.status, response.text);
+    emailjs
+      .send(serviceID, templateID, templateParams, publicKey)
+      .then(() => {
         setSubmitted(true);
         reset();
         setTimeout(() => setSubmitted(false), 5000);
       })
-      .catch((err) => {
-        console.error('FAILED...', err);
-        alert("Oops! Something went wrong. Please try again later.");
+      .catch(() => {
+        setServerError('Failed to send message. Please try again.');
+        setTimeout(() => setServerError(null), 6000);
       })
-      .finally(() => {
-        setIsSending(false);
-      });
+      .finally(() => setIsSending(false));
   };
 
   return (
-    <section ref={ref} id="contact" className="py-24 px-6 bg-[#fafafa] dark:bg-[#080808] transition-colors duration-500">
-      <div className="container mx-auto max-w-5xl">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+    <section
+      ref={ref}
+      id="contact"
+      className="py-16 sm:py-24 px-4 sm:px-6 bg-[#fafafa] dark:bg-[#080808] transition-colors duration-500 overflow-hidden"
+    >
+      <div className="max-w-6xl mx-auto">
+        {/* Grid Layout: Column on mobile, Row on Large screens */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
-          <motion.div animate={controls} initial={{ opacity: 0, x: -30 }} className="space-y-8">
+          {/* Left Side: Text Content */}
+          <motion.div
+            animate={controls}
+            initial={{ opacity: 0, y: 20 }}
+            className="space-y-6 sm:space-y-8 text-center lg:text-left"
+          >
             <div>
-              <span className="text-blue-600 font-mono text-xs uppercase tracking-[0.4em] mb-4 block font-bold">Get In Touch</span>
-              <h2 className="text-5xl md:text-7xl font-black dark:text-white tracking-tighter mb-6 leading-none">
-                Let's Build <br /> Something <span className="text-blue-600 italic font-light tracking-normal">Great.</span>
+              <span className="text-blue-600 font-mono text-xs uppercase tracking-[0.35em] font-bold block mb-4">
+                Get In Touch
+              </span>
+
+              <h2 className="text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-black dark:text-white tracking-tight leading-[1.1] mb-6">
+                Let’s Build <br />
+                <span className="lg:inline">Something </span>
+                <span className="text-blue-600 italic font-light tracking-normal">
+                  Great.
+                </span>
               </h2>
-              <p className="text-lg text-gray-500 dark:text-gray-400 max-w-sm leading-relaxed">
-                Whether you have a question or just want to say hi, my inbox is always open.
+
+              <p className="text-base sm:text-lg text-gray-500 dark:text-gray-400 max-w-md mx-auto lg:mx-0 leading-relaxed">
+                Whether you have a question or want to work together,
+                feel free to reach out anytime. I'll get back to you as soon as possible!
               </p>
             </div>
-            <div className="flex items-center gap-4 group">
-              <div className="w-12 h-12 rounded-2xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/10 flex items-center justify-center text-blue-600 shadow-sm transition-transform group-hover:rotate-12">
-                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+
+            {/* Email Contact Detail */}
+            <div className="flex items-center justify-center lg:justify-start gap-4 group">
+              <div className="w-12 h-12 rounded-2xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/10 flex items-center justify-center text-blue-600 shadow-sm group-hover:rotate-12 transition-transform duration-300">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.5"
+                >
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
               </div>
-              <div>
-                <p className="text-[10px] uppercase tracking-widest text-gray-400 font-bold mb-0.5">Contact Email</p>
-                <span className="text-sm font-semibold dark:text-gray-300">tandelsonali3105@gmail.com</span>
+
+              <div className="text-left">
+                <p className="text-[10px] uppercase tracking-widest text-gray-400 font-bold">
+                  Contact Email
+                </p>
+                <span className="text-sm sm:text-base font-semibold dark:text-gray-300 break-all">
+                  tandelsonali31@gmail.com
+                </span>
               </div>
             </div>
           </motion.div>
 
-          <motion.div animate={controls} initial={{ opacity: 0, x: 30 }} className="relative">
-            <div className="bg-white dark:bg-[#111] p-8 md:p-10 rounded-[2.5rem] border border-gray-100 dark:border-white/5 shadow-2xl dark:shadow-none">
+          {/* Right Side: Form Card */}
+          <motion.div
+            animate={controls}
+            initial={{ opacity: 0, scale: 0.95 }}
+            className="relative w-full max-w-xl mx-auto lg:mx-0"
+          >
+            <div className="bg-white dark:bg-[#111] p-6 sm:p-8 md:p-10 rounded-[2.5rem] border border-gray-100 dark:border-white/10 shadow-2xl dark:shadow-none">
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
-                
-                <div className="space-y-2">
+
+                {/* Name Field */}
+                <div className="space-y-1">
                   <input
-                    {...register('name', { required: "Name is required" })}
+                    {...register('name', { required: 'Name is required' })}
                     placeholder="Full Name"
                     disabled={isSending}
-                    className="w-full bg-gray-50 dark:bg-white/5 border border-transparent focus:border-blue-600 focus:bg-white dark:focus:bg-transparent p-4 rounded-2xl outline-none transition-all dark:text-white disabled:opacity-50"
+                    className="w-full p-4 rounded-xl bg-gray-50 dark:bg-white/5 border border-transparent focus:border-blue-600 focus:bg-white dark:focus:bg-transparent dark:text-white outline-none transition text-sm sm:text-base disabled:opacity-50"
                   />
-                  {errors.name && <p className="text-red-500 text-[10px] font-bold uppercase ml-2 tracking-widest">{errors.name.message}</p>}
+                  {errors.name && (
+                    <p className="text-red-500 text-[10px] ml-2 font-bold uppercase tracking-widest">
+                      {errors.name.message}
+                    </p>
+                  )}
                 </div>
 
-                <div className="space-y-2">
+                {/* Email Field */}
+                <div className="space-y-1">
                   <input
-                    {...register('email', { 
-                        required: "Email is required",
-                        pattern: { value: /^\S+@\S+$/i, message: "Invalid email address" }
+                    {...register('email', {
+                      required: 'Email is required',
+                      pattern: {
+                        value: /^\S+@\S+$/i,
+                        message: 'Invalid email address',
+                      },
                     })}
                     placeholder="Email Address"
                     disabled={isSending}
-                    className="w-full bg-gray-50 dark:bg-white/5 border border-transparent focus:border-blue-600 focus:bg-white dark:focus:bg-transparent p-4 rounded-2xl outline-none transition-all dark:text-white disabled:opacity-50"
+                    className="w-full p-4 rounded-xl bg-gray-50 dark:bg-white/5 border border-transparent focus:border-blue-600 focus:bg-white dark:focus:bg-transparent dark:text-white outline-none transition text-sm sm:text-base disabled:opacity-50"
                   />
-                  {errors.email && <p className="text-red-500 text-[10px] font-bold uppercase ml-2 tracking-widest">{errors.email.message}</p>}
+                  {errors.email && (
+                    <p className="text-red-500 text-[10px] ml-2 font-bold uppercase tracking-widest">
+                      {errors.email.message}
+                    </p>
+                  )}
                 </div>
 
-                <div className="space-y-2">
+                {/* Message Field */}
+                <div className="space-y-1">
                   <textarea
-                    {...register('message', { required: "Message is required" })}
-                    placeholder="Tell me about your project..."
+                    {...register('message', { required: 'Message is required' })}
                     rows={4}
+                    placeholder="Tell me about your project..."
                     disabled={isSending}
-                    className="w-full bg-gray-50 dark:bg-white/5 border border-transparent focus:border-blue-600 focus:bg-white dark:focus:bg-transparent p-4 rounded-2xl outline-none transition-all dark:text-white resize-none disabled:opacity-50"
-                  ></textarea>
-                  {errors.message && <p className="text-red-500 text-[10px] font-bold uppercase ml-2 tracking-widest">{errors.message.message}</p>}
+                    className="w-full p-4 rounded-xl bg-gray-50 dark:bg-white/5 border border-transparent focus:border-blue-600 focus:bg-white dark:focus:bg-transparent dark:text-white outline-none resize-none transition text-sm sm:text-base disabled:opacity-50"
+                  />
+                  {errors.message && (
+                    <p className="text-red-500 text-[10px] ml-2 font-bold uppercase tracking-widest">
+                      {errors.message.message}
+                    </p>
+                  )}
                 </div>
 
+                {/* Submit Button */}
                 <motion.button
-                  whileTap={{ scale: 0.98 }}
+                  whileTap={{ scale: 0.97 }}
                   disabled={isSending}
                   type="submit"
-                  className={`w-full py-5 rounded-2xl flex items-center justify-center gap-3 transition-all font-black uppercase tracking-[0.2em] text-xs shadow-lg 
-                    ${isSending ? 'bg-gray-400 cursor-not-allowed text-white' : 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-600/20'}
-                  `}
+                  className={`w-full py-5 rounded-2xl font-black uppercase tracking-[0.2em] text-[10px] sm:text-xs transition shadow-lg
+                    ${
+                      isSending
+                        ? 'bg-gray-400 text-white cursor-not-allowed'
+                        : 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-600/20'
+                    }`}
                 >
-                  {isSending ? "Sending Message..." : "Send Message"}
-                  {!isSending && <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>}
+                  {isSending ? 'Sending...' : 'Send Message'}
                 </motion.button>
 
-                <AnimatePresence>
-                  {submitted && (
-                    <motion.div
-                      initial={{ opacity: 0, scale: 0.9 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      exit={{ opacity: 0 }}
-                      className="bg-green-500/10 border border-green-500/20 p-4 rounded-xl text-green-600 text-center text-sm font-bold"
-                    >
-                      ✓ Message Sent Successfully
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                {/* Status Messages Container */}
+                <div className="min-h-[60px] flex items-center justify-center">
+                  <AnimatePresence mode="wait">
+                    {submitted && (
+                      <motion.div
+                        key="success"
+                        initial={{ opacity: 0, y: 10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0 }}
+                        className="w-full bg-green-500/10 border border-green-500/20 p-4 rounded-xl text-green-600 text-center text-xs sm:text-sm font-bold flex items-center justify-center gap-2"
+                      >
+                        <span>✓</span> Message Sent Successfully
+                      </motion.div>
+                    )}
+
+                    {serverError && (
+                      <motion.div
+                        key="error"
+                        initial={{ opacity: 0, y: 10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0 }}
+                        className="w-full bg-red-500/10 border border-red-500/20 p-4 rounded-xl text-red-600 text-center text-xs sm:text-sm font-bold flex items-center justify-center gap-2"
+                      >
+                        <span>✕</span> {serverError}
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
+
               </form>
             </div>
           </motion.div>
+
         </div>
       </div>
     </section>

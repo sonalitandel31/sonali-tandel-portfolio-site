@@ -23,7 +23,7 @@ const Footer = () => {
           </a>
 
           <a
-            href="mailto:tandelsonali3105@gmail.com"
+            href="mailto:tandelsonali31@gmail.com"
             className="hover:underline transition-colors"
           >
             Email
