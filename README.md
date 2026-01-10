@@ -6,7 +6,7 @@ The portfolio reflects my focus on clean UI, responsive design, and modern front
 ---
 
 ## 🚀 Live Demo
-🔗 https://sonali-tandel-portfolio.vercel.app  
+🔗 https://sonali-tandel-portfolio-site.vercel.app  
 *(Deployed using Vercel)*
 
 ---
