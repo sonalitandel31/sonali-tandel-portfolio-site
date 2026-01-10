@@ -96,6 +96,6 @@ I enjoy working with modern JavaScript frameworks, writing clean code, and conti
 
 ### 📬 Contact
 
-- **GitHub:** https://github.com/sonali-tandel
+- **GitHub:** https://github.com/sonalitandel31/
 - **LinkedIn:** https://www.linkedin.com/in/sonali-tandel
 - **Email:** tandelsonali31@gmail.com
