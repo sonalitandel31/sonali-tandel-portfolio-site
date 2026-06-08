@@ -40,6 +40,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
+import Experience from './components/Experience';
 import Education from './components/Education';
 import Projects from './components/Projects';
 import Certificates from './components/Certificates';
@@ -58,6 +59,7 @@ function App() {
     switch (activeTab) {
       case 'about': return <About />;
       case 'skills': return <Skills />;
+      case 'experience': return <Experience />;
       case 'education': return <Education />;
       case 'projects': return <Projects />;
       case 'certificates': return <Certificates />;

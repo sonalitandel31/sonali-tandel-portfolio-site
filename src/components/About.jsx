@@ -44,49 +44,40 @@ const About = () => {
             <p className="text-gray-900 dark:text-white">
               I am a{" "}
               <span className="text-blue-600 font-semibold">
-                Software Engineer
+                Full Stack Developer
               </span>{" "}
-              with a strong foundation in full-stack web development. I enjoy
-              building reliable, user-focused applications while continuously
-              improving my understanding of scalable systems and clean code
-              practices.
+              specializing in the MERN stack. I enjoy building scalable, user-focused applications and architecting modular backend systems that power seamless digital experiences.
             </p>
 
             <p>
-              I primarily work with the{" "}
+              My recent work focuses heavily on{" "}
               <span className="underline decoration-blue-600/30 underline-offset-4 text-gray-800 dark:text-gray-200">
-                MERN stack and PHP
+                MongoDB, Express, React, and Node.js
               </span>
-              , and have developed real-world projects such as an Online Learning
-              Platform, Hospital Management System, and an E-commerce website.
-              These experiences helped me strengthen my skills in API design,
-              data handling, and responsive UI development.
+              . I have developed complex real-world platforms, including an Advanced Learning Management System with virtual classrooms and AI features, as well as a secure Team Content Management System built during my software engineering internship.
             </p>
 
             <p>
-              I believe good software should be easy to use, easy to maintain,
-              and built with long-term scalability in mind. I actively focus on
-              writing readable code and learning industry best practices through
-              hands-on development.
+              I believe good software should be easy to use, highly secure (like implementing robust JWT authentication), and built with long-term scalability in mind. I actively focus on writing clean API routes and responsive UI components.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-10">
               {[
                 {
                   label: "Frontend",
-                  value: "React.js, JavaScript, Bootstrap, Tailwind CSS",
+                  value: "React.js, Next.js, Tailwind CSS, HTML5",
                 },
                 {
                   label: "Backend",
-                  value: "Node.js, Express.js, PHP",
+                  value: "Node.js, Express.js, REST APIs",
                 },
                 {
-                  label: "Database",
-                  value: "MongoDB, MySQL",
+                  label: "Database & Tools",
+                  value: "MongoDB, MySQL, Git, Cloudinary",
                 },
                 {
-                  label: "Focus",
-                  value: "Clean Code, Practical UX, Learning Scalability",
+                  label: "Core Focus",
+                  value: "MERN Architecture, AI Integration, JWT Auth",
                 },
               ].map((item, index) => (
                 <div
@@ -104,8 +95,7 @@ const About = () => {
             </div>
 
             <p className="text-sm text-gray-500 dark:text-gray-400 pt-6">
-              Currently strengthening my skills in advanced React concepts,
-              backend fundamentals, and modern development workflows.
+              Currently optimizing offline capabilities through Progressive Web Apps (PWAs) and exploring advanced AI-driven content generation workflows.
             </p>
           </motion.div>
         </div>

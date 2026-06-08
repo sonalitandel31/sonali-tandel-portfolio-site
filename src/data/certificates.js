@@ -1,6 +1,14 @@
 const certificates = [
   {
     id: 1,
+    title: "Meta React",
+    issuer: "Coursera",
+    date: "Mar 2026",
+    image: "/assets/certificates/meta_react.png",
+    link: "https://www.coursera.org/account/accomplishments/specialization/D7YABLX3PH4B"
+  },
+  {
+    id: 2,
     title: "Angular 17",
     issuer: "Coursera",
     date: "Nov 2025",
@@ -8,7 +16,7 @@ const certificates = [
     link: "https://www.coursera.org/account/accomplishments/specialization/SWRS7X9EGSH8"
   },
   {
-    id: 2,
+    id: 3,
     title: "Introduction to Git and GitHub",
     issuer: "Coursera",
     date: "Aug 2025",
@@ -16,7 +24,7 @@ const certificates = [
     link: "https://coursera.org/share/a0379120d858d223d929378c72ecd540"
   },
   {
-  id: 3,
+  id: 4,
     title: "Artificial Intelligence Course Completion Certificate",
     issuer: "YHills",
     date: "Apr 2025",
@@ -24,7 +32,7 @@ const certificates = [
     link: "#"
   },
   {
-  id: 4,
+  id: 5,
     title: "Artificial Intelligence Project Completion Certificate",
     issuer: "YHills",
     date: "Apr 2025",
@@ -32,7 +40,7 @@ const certificates = [
     link: "#"
   },
   {
-  id: 5,
+  id: 6,
     title: "Artificial Intelligence Internship Completion Certificate",
     issuer: "YHills",
     date: "Apr 2025",
@@ -40,7 +48,7 @@ const certificates = [
     link: "#"
   },
   {
-  id: 6,
+  id: 7,
     title: "Data Visualization with Power BI",
     issuer: "The Great Learning",
     date: "Jan 2024",
@@ -48,7 +56,7 @@ const certificates = [
     link: "https://www.mygreatlearning.com/certificate/CAKMMRCU"
   },
   {
-  id: 7,
+  id: 8,
     title: "Power BI Data Modelling Basics",
     issuer: "Simplilearn",
     date: "Jan 2024",

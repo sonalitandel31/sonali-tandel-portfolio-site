@@ -1,25 +1,33 @@
 export const skills = {
+  languages: [
+    { name: "JavaScript", level: 85 },
+    { name: "Python", level: 75 },
+    { name: "Java", level: 65 },
+    { name: "C++", level: 60 },
+    { name: "C", level: 60 }
+  ],
   frontend: [
-    { name: "HTML", level: 85 },
-    { name: "CSS", level: 82 },
-    { name: "JavaScript", level: 80 },
-    { name: "React.js", level: 78 },
-    { name: "Bootstrap", level: 70 },
-    { name: "Tailwind CSS", level: 65 }
+    { name: "React.js", level: 85 },
+    { name: "HTML5", level: 85 },
+    { name: "CSS3", level: 85 },
+    { name: "Tailwind CSS", level: 80 },
+    { name: "Next.js", level: 75 },
+    { name: "Angular", level: 70 }
   ],
   backend: [
-    { name: "Node.js", level: 70 },
-    { name: "Express.js", level: 70 },
-    { name: "PHP", level: 65 }
+    { name: "Node.js", level: 80 },
+    { name: "Express.js", level: 80 },
+    { name: "PHP", level: 70 }
   ],
   database: [
-    { name: "MongoDB", level: 68 },
-    { name: "MySQL", level: 66 }
+    { name: "MongoDB", level: 80 },
+    { name: "MySQL", level: 75 }
   ],
   tools: [
-  { name: "Git", level: 75 },
-  { name: "GitHub", level: 72 },
-  { name: "VS Code", level: 80 },
-  { name: "Postman", level: 70 }
-]
+    { name: "VS Code", level: 85 },
+    { name: "Git", level: 80 },
+    { name: "GitHub", level: 80 },
+    { name: "Postman", level: 75 },
+    { name: "Cloudinary", level: 70 }
+  ]
 };

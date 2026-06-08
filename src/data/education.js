@@ -4,6 +4,7 @@ const education = [
     institution:
       "Dolat-Usha Institute of Applied Sciences & Dhiru-Sarla Institute of Management and Commerce, Valsad | Veer Narmad South Gujarat University, Surat",
     year: "June 2025 – Present",
+    grade: "SGPA: 9.36 / 10",
   },
   {
     degree: "Bachelor of Science (Computer Science)",

@@ -52,17 +52,23 @@ const ProjectCard = ({ project, index, controls }) => {
               ))}
             </div>
 
-            <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed line-clamp-2 mb-6">
-              {Array.isArray(project.description)
-                ? project.description[0]
-                : project.description}
-            </p>
+            {/* FIXED DESCRIPTION SECTION */}
+            <ul className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-6 space-y-2 list-disc list-inside">
+              {Array.isArray(project.description) ? (
+                project.description.map((desc, i) => (
+                  <li key={i}>{desc}</li>
+                ))
+              ) : (
+                <li>{project.description}</li>
+              )}
+            </ul>
           </div>
 
           <div className="flex items-center justify-between pt-5 border-t border-gray-50 dark:border-white/5">
             <a
               href={isDemoAvailable ? project.demo : "#"}
               target="_blank"
+              rel="noopener noreferrer"
               className={`text-[11px] font-black uppercase tracking-widest transition-all ${
                 isDemoAvailable
                   ? "text-blue-600 hover:opacity-70"
@@ -72,10 +78,11 @@ const ProjectCard = ({ project, index, controls }) => {
               Live Preview
             </a>
 
-            {project.github && (
+            {project.github && project.github !== "#" && (
               <a
                 href={project.github}
                 target="_blank"
+                rel="noopener noreferrer"
                 className="text-[11px] font-black uppercase tracking-widest text-gray-900 dark:text-white hover:text-blue-600"
               >
                 GitHub

@@ -1,11 +1,24 @@
 const projects = [
   {
     id: 1,
-    title: "Online Learning Platform (LearnX)",
+    title: "Team Content Management System (CMS)",
     description: [
-      "Instructors can upload and manage courses and students",
-      "Admin can manage users, approve courses, and view analytics",
-      "Authentication and role-based access control implemented"
+      "Developed backend architecture using Node.js and Express.js with JWT-based authentication and refresh token security.",
+      "Built responsive admin dashboards and integrated Cloudinary for secure media upload and management.",
+      "Developed AI-powered input/output editor components for content generation workflows within a 5-member team."
+    ],
+    tech: ["Node.js", "Express.js", "Next.js", "Cloudinary", "JWT"],
+    demo: "#", 
+    github: "#", 
+    image: "/assets/projects/cms.png",
+  },
+  {
+    id: 2,
+    title: "Advanced Learning Management System (LMS)",
+    description: [
+      "Developed a scalable MERN-based e-learning platform supporting secure course and user management workflows.",
+      "Integrated Zoom live classes, AI-powered personalized learning features, and gamification modules (XP/badges).",
+      "Built discussion forums with upvote logic, moderation controls, and automated email workflows."
     ],
     tech: ["MongoDB", "Express.js", "React.js", "Node.js"],
     demo: "#",
@@ -13,45 +26,56 @@ const projects = [
     image: "/assets/projects/lms.png",
   },
   {
-    id: 2,
+    id: 3,
     title: "Hospital Management System",
-    description: ["Built a web app for managing hospital operations including patients, doctors, and appointments."],
+    description: [
+      "Developed a hospital management system for managing patients, appointments, and admin workflows."
+    ],
     tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Hospital-Management-System",
     image: "/assets/projects/hms.png",
   },
   {
-    id: 3,
+    id: 4,
     title: "Online Shopping Website (MS Fashion)",
-    description: ["Developed a clothing e-commerce platform with product search, cart, authentication, and admin panel."],
+    description: [
+      "Developed a clothing e-commerce platform with product search, cart, authentication, and admin panel."
+    ],
     tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Ecommerce-Clothing-Store",
     image: "/assets/projects/ecommerce.png",
   },
   {
-    id: 4,
+    id: 5,
     title: "AI Powered Resume Screening Tool",
-    description: ["Parsed and ranked resumes using cosine similarity; included UI for upload and results export."],
+    description: [
+      "Built an AI-powered resume screening system using NLP-based candidate matching and ranking.",
+      "Included UI for seamless document upload and results export."
+    ],
     tech: ["Python", "NLP (spaCy, TF-IDF)", "Streamlit"],
     demo: "#",
     github: "https://github.com/sonalitandel31/AI-Powered-Resume-Screening-Tool",
     image: "/assets/projects/resume_screener.png",
   },
   {
-    id: 5,
+    id: 6,
     title: "Face Mask Detection System",
-    description: ["Full-stack LMS platform with course management."],
+    description: [
+      "Developed a real-time computer vision model to detect face masks using Convolutional Neural Networks (CNN)."
+    ],
     tech: ["OpenCV", "TensorFlow", "CNN"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Face-Mask-Detector",
     image: "/assets/projects/face_mask.png",
   },
   {
-    id: 6,
+    id: 7,
     title: "Fake News Detection System",
-    description: ["Full-stack LMS platform with course management."],
+    description: [
+      "Implemented an NLP machine learning model to classify and detect fake news articles using text analysis."
+    ],
     tech: ["Python", "Scikit-learn", "NLTK"],
     demo: "#",
     github: "https://github.com/sonalitandel31/Fake-News-Detector",
