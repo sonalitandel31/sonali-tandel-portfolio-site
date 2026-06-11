@@ -21,7 +21,7 @@ const projects = [
       "Built discussion forums with upvote logic, moderation controls, and automated email workflows."
     ],
     tech: ["MongoDB", "Express.js", "React.js", "Node.js"],
-    demo: "#",
+    demo: "https://online-learning-platform-mern-flax.vercel.app/",
     github: "https://github.com/sonalitandel31/Online-Learning-Platform_MERN",
     image: "/assets/projects/lms.png",
   },
