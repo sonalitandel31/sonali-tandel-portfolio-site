@@ -15,7 +15,7 @@ const ProjectCard = ({ project, index, controls }) => {
           <img
             src={previewImage}
             alt="Preview"
-            className="max-w-full max-h-full rounded-xl shadow-2xl"
+            className="max-w-full max-h-full object-contain rounded-xl shadow-2xl"
           />
         </div>
       )}
@@ -26,15 +26,16 @@ const ProjectCard = ({ project, index, controls }) => {
         transition={{ delay: index * 0.1, duration: 0.6 }}
         className="group flex flex-col h-full bg-white dark:bg-[#111] border border-gray-100 dark:border-white/5 rounded-2xl overflow-hidden transition-all duration-300 hover:border-blue-500/30"
       >
-        <div className="relative aspect-[16/10] bg-gray-50 dark:bg-black flex items-center justify-center">
+        {/* IMAGE CONTAINER UPDATED */}
+        <div className="relative w-full h-48 overflow-hidden bg-gray-50 dark:bg-black">
           <img
             src={project.image}
             alt={project.title}
             onClick={() => setPreviewImage(project.image)}
-            className="max-w-full max-h-full object-contain cursor-pointer transition-transform duration-300 group-hover:scale-105"
+            // object-top add kiya hai
+            className="w-full h-full object-cover object-top cursor-pointer transition-transform duration-500 group-hover:scale-110"
           />
         </div>
-
         <div className="p-6 flex flex-col flex-grow">
           <div className="flex-grow">
             <h3 className="text-xl font-bold dark:text-white mb-2 tracking-tight group-hover:text-blue-600 transition-colors">
@@ -69,11 +70,10 @@ const ProjectCard = ({ project, index, controls }) => {
               href={isDemoAvailable ? project.demo : "#"}
               target="_blank"
               rel="noopener noreferrer"
-              className={`text-[11px] font-black uppercase tracking-widest transition-all ${
-                isDemoAvailable
+              className={`text-[11px] font-black uppercase tracking-widest transition-all ${isDemoAvailable
                   ? "text-blue-600 hover:opacity-70"
                   : "text-gray-300 pointer-events-none"
-              }`}
+                }`}
             >
               Live Preview
             </a>
