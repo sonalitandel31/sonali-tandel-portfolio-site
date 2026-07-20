@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Download } from "lucide-react";
 
 const Hero = () => {
   const containerVariants = {
@@ -69,10 +70,10 @@ const Hero = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             href="/assets/resume.pdf"
-            download
-            className="px-8 py-4 bg-white dark:bg-gray-800 text-gray-900 dark:text-white border border-gray-200 dark:border-gray-700 rounded-2xl font-bold hover:bg-gray-50 dark:hover:bg-gray-700 transition-all shadow-sm"
+            download="Sonali_Tandel_Resume.pdf"
+            className="w-14 h-14 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-lg flex items-center justify-center text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 transition-all"
           >
-            Download CV
+            <Download size={24} />
           </motion.a>
         </motion.div>
       </motion.div>
@@ -92,11 +93,11 @@ const Hero = () => {
               alt="Sonali Tandel"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
-            
+
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
           </div>
 
-          <motion.div 
+          <motion.div
             initial={{ y: 20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ delay: 0.8, duration: 0.5 }}

@@ -26,13 +26,11 @@ const ProjectCard = ({ project, index, controls }) => {
         transition={{ delay: index * 0.1, duration: 0.6 }}
         className="group flex flex-col h-full bg-white dark:bg-[#111] border border-gray-100 dark:border-white/5 rounded-2xl overflow-hidden transition-all duration-300 hover:border-blue-500/30"
       >
-        {/* IMAGE CONTAINER UPDATED */}
         <div className="relative w-full h-48 overflow-hidden bg-gray-50 dark:bg-black">
           <img
             src={project.image}
             alt={project.title}
             onClick={() => setPreviewImage(project.image)}
-            // object-top add kiya hai
             className="w-full h-full object-cover object-top cursor-pointer transition-transform duration-500 group-hover:scale-110"
           />
         </div>
@@ -53,7 +51,6 @@ const ProjectCard = ({ project, index, controls }) => {
               ))}
             </div>
 
-            {/* FIXED DESCRIPTION SECTION */}
             <ul className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-6 space-y-2 list-disc list-inside">
               {Array.isArray(project.description) ? (
                 project.description.map((desc, i) => (

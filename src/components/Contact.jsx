@@ -30,6 +30,7 @@ const Contact = () => {
       from_email: data.email,
       message: data.message,
       to_name: 'Sonali Tandel',
+      subject: `Portfolio Contact - ${data.name}`,
     };
 
     emailjs
@@ -55,7 +56,7 @@ const Contact = () => {
       <div className="max-w-6xl mx-auto">
         {/* Grid Layout: Column on mobile, Row on Large screens */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          
+
           {/* Left Side: Text Content */}
           <motion.div
             animate={controls}
@@ -175,10 +176,9 @@ const Contact = () => {
                   disabled={isSending}
                   type="submit"
                   className={`w-full py-5 rounded-2xl font-black uppercase tracking-[0.2em] text-[10px] sm:text-xs transition shadow-lg
-                    ${
-                      isSending
-                        ? 'bg-gray-400 text-white cursor-not-allowed'
-                        : 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-600/20'
+                    ${isSending
+                      ? 'bg-gray-400 text-white cursor-not-allowed'
+                      : 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-600/20'
                     }`}
                 >
                   {isSending ? 'Sending...' : 'Send Message'}
